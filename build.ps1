@@ -58,7 +58,7 @@ $refs = @(
     "$managed\Assembly-CSharp.dll", "$managed\Assembly-CSharp-firstpass.dll",
     "$managed\UnityEngine.CoreModule.dll", "$managed\UnityEngine.dll",
     "$managed\PhotonUnityNetworking.dll", "$managed\PhotonRealtime.dll",
-    "$libs\BepInEx.dll", "$libs\0Harmony.dll"
+    "$libs\BepInEx.dll", "$libs\0Harmony.dll", "$libs\VoidManager.dll"
 ) | Where-Object { Test-Path $_ } | ForEach-Object { "-r:$_" }
 
 $out = Join-Path $PSScriptRoot 'VoidCrewSlotCycle.dll'
