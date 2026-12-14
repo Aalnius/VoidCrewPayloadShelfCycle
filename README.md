@@ -9,7 +9,7 @@ With several launchers, cycling walks every shelf slot of every launcher in orde
 
 ## Multiplayer and the Void Crew modding policy
 
-The mod registers itself as a `[mod_session]` mod through Void Manager (it is listed in Void Manager's F5 menu, which is now a dependency), because items moving between sockets can be seen by other players, and it only acts while the room is marked as a session mod.
+The mod registers itself as a `[mod_session]` mod by calling `ModdingUtils.RegisterSessionMod()` and through Void Manager (it is listed in Void Manager's F5 menu, which is now a dependency), because items moving between sockets can be seen by other players, and it only acts while the room is marked as a session mod.
 
 - The **host** needs the mod (or another session mod) so the room is marked.
 - The **pilot** needs the mod, because the cycle input runs on their machine.

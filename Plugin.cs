@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace VoidCrewSlotCycle
 {
-    [BepInPlugin(Id, "Payload Shelf Cycle", "1.1.0")]
+    [BepInPlugin(Id, "Payload Shelf Cycle", "1.1.1")]
     public class Plugin : BaseUnityPlugin
     {
         public const string Id = "voidcrew.payloadshelfcycle";
@@ -22,7 +22,10 @@ namespace VoidCrewSlotCycle
         {
             Logger = base.Logger;
             new Harmony(Id).PatchAll(typeof(Plugin).Assembly);
-            // Void Manager marks the session as modded for us: see PayloadShelfCycleVoidPlugin (MPType Session).
+            // Void Crew modding guidelines: a mod that changes what other players see must register as a session mod.
+            // (It is also listed in Void Manager as a Session mod: see PayloadShelfCycleVoidPlugin.)
+            try { ModdingUtils.RegisterSessionMod(); Logger.LogInfo("Registered as a session mod"); }
+            catch (System.Exception e) { Logger.LogWarning("Could not register session mod: " + e.Message); }
             Logger.LogInfo("Payload Shelf Cycle loaded");
         }
     }

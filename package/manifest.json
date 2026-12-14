@@ -1,6 +1,6 @@
 {
   "name": "PayloadShelfCycle",
-  "version_number": "1.1.0",
+  "version_number": "1.1.1",
   "website_url": "https://github.com/Aalnius/VoidCrewPayloadShelfCycle",
   "description": "Cycle payloads from launcher shelf slots into the launch slot, across all payload launchers, instead of just switching launchers.",
   "dependencies": ["BepInEx-BepInExPack-5.4.2305", "NihilityShift-VoidManager-1.2.11"]
